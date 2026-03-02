@@ -1,0 +1,43 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 900;
+}
+h1{
+    background-color: blueviolet;
+    text-align: center;
+    border-radius: 10px;
+}
+h3{
+    color: red;
+    background-color: burlywood;
+    border-radius: 10px;
+    border-left-color:5px solid red ;
+    box-shadow: 10px 5px 20px yellow;
+    padding: 5px;
+}
+audio{
+    width: 100%;
+    border-radius: 30px;
+    box-shadow: 5px 5px 10px yellow;
+}
+h2{
+    background-color: blueviolet;
+    text-align: center;
+    border-radius: 10px;
+    padding: 10px;
+}
+video{
+    box-shadow: 5px 5px 10px yellow;
+}
+mark{
+    background-color: crimson;
+    border-radius: 4px;
+}
+del{
+    background-color:coral ;
+}
+h4{
+    color: mediumseagreen;
+}
